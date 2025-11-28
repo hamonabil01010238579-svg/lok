@@ -1,0 +1,30 @@
+body {
+    background: #fdf4f4;
+    font-family: "Cairo", sans-serif;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+header h1 { color: #b10045; font-size: 28px; }
+.container { margin-top: 20px; }
+
+.btn {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 80%;
+    background: #ff9bb3;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+section {
+    background: #fff;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00000010;
+}
